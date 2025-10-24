@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khu tự trị của LiBia</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: url("https://i.postimg.cc/NMM6YytF/A-nh-ma-n-hi-nh-2025-10-24-lu-c-01-41-06.png") no-repeat center center/cover;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #b47ddb;
+      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .image-box {
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 25px;
+      padding: 10px;
+      box-shadow: 0 0 25px rgba(160, 80, 220, 0.4);
+      backdrop-filter: blur(5px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      width: 650px;
+      height: 350px;
+      margin-bottom: 30px;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .image-box:hover {
+      box-shadow: 0 0 45px rgba(180, 100, 255, 0.6);
+      transform: scale(1.03);
+    }
+
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .button {
+      background: linear-gradient(90deg, #e58bc0, #b57ff0);
+      color: white;
+      font-size: 1.3rem;
+      font-weight: bold;
+      padding: 15px 45px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(162, 79, 208, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(162, 79, 208, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <h1>Chào mừng đến với khu tự trị của LiBia</h1>
+
+  <div class="image-box">
+    <img src="https://i.postimg.cc/7ZTNcJ9q/A-nh-ma-n-hi-nh-2025-10-24-lu-c-00-49-02.png" alt="LiBia Image">
+  </div>
+
+  <a href="https://discord.gg/XaMhKHVqam" target="_blank" class="button">Chào mừng đến với địa ngục :)</a>
+</body>
+</html>
+
